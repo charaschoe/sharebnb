@@ -1,0 +1,37 @@
+#percentage-output-hosts {
+	text-align: center;
+	font-size: 18px;
+	font-weight: bold;
+}
+
+#chart-container .axis path,
+#chart-container .axis line {
+	fill: none;
+	stroke: #fff;
+	shape-rendering: crispEdges;
+}
+
+#chart-container .axis text {
+	font-size: clamp(9px, 0.85vw, 13px);
+	font-weight: 400;
+}
+
+#chart-container {
+	width: 100%;
+	height: 100%;
+}
+
+.tooltip {
+	position: absolute;
+	text-align: left;
+	width: auto;
+	height: auto;
+	font: clamp(11px, 1vw, 15px) "Inter", sans-serif;
+	font-weight: 400;
+	border: none;
+	pointer-events: none;
+	opacity: 0;
+	color: #fff;
+	background-color: transparent;
+	box-shadow: none;
+}

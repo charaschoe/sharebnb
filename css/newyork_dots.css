@@ -1,0 +1,34 @@
+.dot {
+	width: clamp(8px, 2.8vmin, 20px);
+	height: clamp(8px, 2.8vmin, 20px);
+	border-radius: 50%;
+	display: inline-block;
+	margin: clamp(3px, 0.9vmin, 9px);
+	transition: opacity 0.16s ease;
+}
+.affordable {
+	background-color: white;
+}
+.non-affordable {
+	background-color: black;
+}
+/* .container {
+	background-color: #a8f0c6;
+	padding: 20px;
+	text-align: center;
+} */
+
+.dots-wrapper {
+	display: grid;
+	grid-template-columns: repeat(10, auto);
+	grid-template-rows: repeat(5, auto); /* Ensure dots are placed in rows */
+	justify-content: center;
+	align-content: center;
+	place-items: center;
+	width: 100%;
+	height: 100%;
+}
+
+.dot:hover {
+	opacity: 0.78;
+}

@@ -1,0 +1,30 @@
+#new-york-bubbles .borough-node {
+	cursor: pointer;
+	outline: none;
+}
+
+#new-york-bubbles .borough-visible-circle {
+	fill: rgba(255, 255, 255, 0.08);
+	stroke: rgba(255, 255, 255, 0.86);
+	stroke-width: 2px;
+	transition: fill 0.16s ease, stroke 0.16s ease, stroke-width 0.16s ease;
+}
+
+#new-york-bubbles .borough-hit-area {
+	fill: transparent;
+	stroke: transparent;
+}
+
+#new-york-bubbles .borough-node:hover .borough-visible-circle,
+#new-york-bubbles .borough-node:focus .borough-visible-circle,
+#new-york-bubbles .borough-node.is-selected .borough-visible-circle {
+	fill: rgba(255, 255, 255, 0.18);
+	stroke: #ffffff;
+	stroke-width: 3px;
+}
+
+#new-york-bubbles text {
+	fill: white;
+	text-anchor: middle;
+	pointer-events: none;
+}

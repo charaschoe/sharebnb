@@ -1,0 +1,109 @@
+@keyframes loadAnimation {
+	0% {
+		transform: translateX(-100%) scale(0);
+		opacity: 0;
+	}
+	100% {
+		transform: translateX(0) scale(1);
+		opacity: 1;
+	}
+}
+
+#treemap-container svg {
+	animation: loadAnimation cubic-bezier(0.39, 1.575, 1.965, 2.5) ease-in-out;
+}
+
+/* Animation beim Klicken */
+@keyframes clickAnimation {
+	0% {
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(1.1);
+	}
+	100% {
+		transform: scale(1);
+	}
+}
+
+#treemap-container circle.clicked {
+	animation: clickAnimation 0.9s ease;
+}
+
+#treemap-container circle:nth-child(odd) {
+	animation: loadAnimationFromLeft 1s ease-out;
+}
+
+#treemap-container circle:nth-child(even) {
+	animation: loadAnimationFromRight 1s ease-out;
+}
+
+/* @keyframes loadAnimationFromLeft {
+  0% {
+    transform: translateX(-100%) scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes loadAnimationFromRight {
+  0% {
+    transform: translateX(100%) scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+} */
+
+/* Allgemeine Schriftart */
+#treemap-container svg {
+	font-family: "Inter", sans-serif;
+}
+
+/* Textstile für die Treemap */
+#treemap-container text {
+	fill: white;
+	font-size: clamp(9px, 1vw, 13px);
+	font-weight: bold;
+}
+
+/* Container-Eigenschaften */
+#treemap-container {
+	margin: 0;
+	text-align: center;
+	width: 100%;
+	height: 100%;
+}
+
+#percentage-output-room-types {
+	/* bearbeiten */
+	font-size: 16px;
+	font-weight: bold;
+	margin-top: 0px;
+}
+
+/* Styles für die Kreise im Pack-Layout von script_tokyo.js */
+/* circle {
+	transition: fill 0.3s ease;
+} */
+
+#treemap-container .pack-node {
+	cursor: pointer;
+	outline: none;
+}
+
+#treemap-container .pack-visible-circle {
+	transition: opacity 0.2s ease, stroke-width 0.2s ease;
+}
+
+#treemap-container .pack-node:hover .pack-visible-circle,
+#treemap-container .pack-node:focus .pack-visible-circle {
+	stroke: black;
+	stroke-width: 2px;
+	opacity: 1;
+}
