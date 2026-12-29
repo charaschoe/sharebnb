@@ -2,13 +2,13 @@ table {
 	border: 1px solid rgba(255, 255, 255, 0.163);
 	border-collapse: collapse;
 	height: calc(100% - 25px);
-	margin: 0 12.5px;
+	margin: 0 auto;
 	table-layout: relative;
-	width: auto;
+	width: 100%;
 	height: auto;
 	font-size: 1rem;
 	text-align: left;
-	margin-top: -50px;
+	margin-top: 0;
 }
 
 /* Table row styling */
